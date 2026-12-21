@@ -11,3 +11,7 @@ The system calculates and displays the real-time speed of the locked object (mea
 
 ### 03. Trajectory Tracking
 The radar maps and evaluates the movement path (radial and sideways displacement vectors) of the locked object to predict and follow its directional trajectory.
+
+advanceradar folder is the Arduino UNO code for the Ultrasonic RADAR With Smart Auto-Lock
+
+targetlockgui folder is the Processing code for the Ultrasonic RADAR With Smart Auto-Lock
