@@ -1,3 +1,5 @@
+//Arduino Code for Ultrasonic RADAR With Smart Auto-Lock
+
 #include <Servo.h>
 
 const int trigPin = 10;
